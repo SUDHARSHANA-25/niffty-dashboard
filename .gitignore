@@ -1,0 +1,33 @@
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+.streamlit/secrets/
+
+# Local IDE state (keep shared project settings if intentionally added)
+.idea/
