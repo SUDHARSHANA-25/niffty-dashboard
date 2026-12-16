@@ -66,7 +66,7 @@ st.markdown(
         color: var(--white) !important;
         font-family: 'Manrope', sans-serif;
     }
-    [data-testid="stHeader"] { background: rgba(5, 5, 5, .94); }
+    [data-testid="stHeader"] { background: var(--bg) !important; }
     [data-testid="stSidebar"] {
         background: var(--sidebar);
         border-right: 1px solid var(--line);
@@ -84,11 +84,44 @@ st.markdown(
         color: var(--muted) !important;
         font-size: .78rem;
     }
-    [data-baseweb="select"] > div, [data-testid="stDateInput"] input,
-    [data-testid="stTextInput"] input {
+    [data-testid="stSelectbox"] [role="group"] {
+        background: var(--panel-raised) !important;
+        border: 1px solid var(--line) !important;
+        border-radius: 6px;
+    }
+    [data-testid="stSelectbox"] [role="combobox"] {
+        background: transparent !important;
+        color: var(--white) !important;
+    }
+    [data-testid="stSelectbox"] button {
+        background: transparent !important;
+        color: var(--muted) !important;
+        border: 0 !important;
+    }
+    [data-testid="stDateInput"] input, [data-testid="stTextInput"] input {
         background: var(--panel-raised) !important;
         color: var(--white) !important;
         border-color: var(--line) !important;
+    }
+    [data-testid="stDateInputField"] {
+        background: var(--panel-raised) !important;
+        color: var(--white) !important;
+        border-color: var(--line) !important;
+        border-radius: 6px;
+    }
+    [data-testid="stFileUploader"] [data-testid="stFileUploaderDropzone"] {
+        background: var(--panel-raised) !important;
+        border-color: var(--line) !important;
+    }
+    [data-testid="stFileUploader"] button {
+        color: var(--white) !important;
+        background: var(--panel) !important;
+        border-color: var(--line) !important;
+    }
+    [data-testid="stFileUploader"] small { color: var(--muted) !important; }
+    [role="listbox"], [role="option"] {
+        background: var(--panel) !important;
+        color: var(--white) !important;
     }
     [data-testid="stMetric"] {
         background: var(--panel);
